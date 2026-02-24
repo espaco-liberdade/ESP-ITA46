@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 46: Acentos y Dialectos - Pasaporte Italiano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #008C45;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .ipa {
+            font-family: monospace;
+            color: #3498db;
+            font-weight: bold;
+        }
+        .pronuncia-guia {
+            font-style: italic;
+            color: #666;
+            font-size: 0.85em;
+            display: block;
+        }
+        .audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2em;
+            color: #3498db;
+            transition: transform 0.2s;
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .audio-btn:hover {
+            transform: scale(1.2);
+        }
+        .nota-gramatical, .bloco-cultural {
+            background: #fdfbeA;
+            border-left: 5px solid #008C45;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .nota-dica {
+            background: #fff0f1;
+            border-left: 5px solid #CD212A;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .gabarito-oculto {
+            background-color: #b21b22;
+            color: #b21b22;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            user-select: none;
+        }
+        .gabarito-oculto:hover {
+            background-color: #fff0f1;
+            color: #b21b22;
+        }
+        .gabarito-section {
+            background-color: #fff8e1;
+            border: 1px solid #ffecb3;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+        .traduccion-pequena {
+            font-size: 0.8em;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- BOTÓN VOLVER -->
+    <div class="max-w-6xl mx-auto mb-6">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-flex items-center text-[#3498db] font-semibold hover:underline">
+            ← Volver al Menú
+        </a>
+    </div>
+
+    <!-- TÍTULO PRINCIPAL -->
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <div class="header-gradient p-1 rounded-lg shadow-lg">
+            <div class="bg-white p-6 rounded-md">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 uppercase tracking-tight">
+                    📘 Clase 46: Acentos y Dialectos 🇮🇹<br>
+                    <span class="text-2xl text-gray-500 font-normal">(Accenti e Dialetti)</span>
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 1. INTRODUCCIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6">1. Introducción</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify">
+                <p><em>¡Ciao!</em> Bienvenido/a a la clase 46. Una de las mayores riquezas de Italia es su increíble diversidad lingüística. Hablar de una única "lengua italiana" es una simplificación.</p>
+                <p>Hoy exploraremos el fascinante mundo de los acentos y dialectos, las "Varias Italias" que conviven en el día a día. Estudiaremos <strong>regionalismos, proverbios y expresiones locales</strong>. Entender este mosaico lingüístico no es solo una curiosidad, sino una habilidad de nivel C1/C2 que permite una comprensión mucho más profunda y auténtica de la cultura italiana y de cómo los italianos se comunican realmente entre sí. <em>Allora, siete pronti per un viaggio linguistico da Nord a Sud? <span class="traduccion-pequena">(Entonces, ¿estáis listos para un viaje lingüístico de Norte a Sur?)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 2. VOCABULARIO CLAVE -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">2. Vocabulario clave: Variedades Lingüísticas</h2>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">L'accento <button class="audio-btn" onclick="playAudio('Laccento')">🔊</button></div></td>
+                            <td>El acento<br><span class="ipa">/latˈtʃɛn.to/</span><br><span class="pronuncia-guia">(La-TCHÊN-to)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il proverbio <button class="audio-btn" onclick="playAudio('Il proverbio')">🔊</button></div></td>
+                            <td>El proverbio<br><span class="ipa">/il proˈvɛr.bjo/</span><br><span class="pronuncia-guia">(Il pro-VÉR-bio)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il dialetto <button class="audio-btn" onclick="playAudio('Il dialetto')">🔊</button></div></td>
+                            <td>El dialecto<br><span class="ipa">/il djaˈlɛt.to/</span><br><span class="pronuncia-guia">(Il dia-LÉT-to)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il modo di dire <button class="audio-btn" onclick="playAudio('Il modo di dire')">🔊</button></div></td>
+                            <td>La expresión idiomática<br><span class="ipa">/il ˈmɔ.do di ˈdi.re/</span><br><span class="pronuncia-guia">(Il MÓ-do di DÍ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La parlata / La cadenza <button class="audio-btn" onclick="playAudio('La parlata')">🔊</button></div></td>
+                            <td>El habla / La cadencia<br><span class="ipa">/la parˈla.ta/, /la kaˈdɛn.tsa/</span><br><span class="pronuncia-guia">(La par-LÁ-ta / La ca-DÊN-tsa)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Comprensibile <button class="audio-btn" onclick="playAudio('Comprensibile')">🔊</button></div></td>
+                            <td>Comprensible<br><span class="ipa">/kom.prenˈsi.bi.le/</span><br><span class="pronuncia-guia">(Com-pren-SÍ-bi-le)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il regionalismo <button class="audio-btn" onclick="playAudio('Il regionalismo')">🔊</button></div></td>
+                            <td>El regionalismo<br><span class="ipa">/il re.dʒo.naˈli.zmo/</span><br><span class="pronuncia-guia">(Il re-djo-na-LÍZ-mo)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Incomprensibile <button class="audio-btn" onclick="playAudio('Incomprensibile')">🔊</button></div></td>
+                            <td>Incomprensible<br><span class="ipa">/in.kom.prenˈsi.bi.le/</span><br><span class="pronuncia-guia">(In-com-pren-SÍ-bi-le)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il Nord <button class="audio-btn" onclick="playAudio('Il Nord')">🔊</button></div></td>
+                            <td>El Norte<br><span class="ipa">/il ˈnɔrd/</span><br><span class="pronuncia-guia">(Il nórd)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il gergo <button class="audio-btn" onclick="playAudio('Il gergo')">🔊</button></div></td>
+                            <td>La jerga<br><span class="ipa">/il ˈdʒɛr.ɡo/</span><br><span class="pronuncia-guia">(Il DJÉR-go)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il Centro <button class="audio-btn" onclick="playAudio('Il Centro')">🔊</button></div></td>
+                            <td>El Centro<br><span class="ipa">/il ˈtʃɛn.tro/</span><br><span class="pronuncia-guia">(Il TCHÊN-tro)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La pronuncia <button class="audio-btn" onclick="playAudio('La pronuncia')">🔊</button></div></td>
+                            <td>La pronunciación<br><span class="ipa">/la proˈnun.tʃa/</span><br><span class="pronuncia-guia">(La pro-NÚN-tcha)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il Sud / Mezzogiorno <button class="audio-btn" onclick="playAudio('Il Sud')">🔊</button></div></td>
+                            <td>El Sur / Mezzogiorno<br><span class="ipa">/il sud/, /med.dzoˈdʒor.no/</span><br><span class="pronuncia-guia">(Il súd / Me-dzo-DJÓR-no)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il significato <button class="audio-btn" onclick="playAudio('Il significato')">🔊</button></div></td>
+                            <td>El significado<br><span class="ipa">/il siɲ.ɲi.fiˈka.to/</span><br><span class="pronuncia-guia">(Il si-nhi-fi-CÁ-to)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">L'isola <button class="audio-btn" onclick="playAudio('Lisola')">🔊</button></div></td>
+                            <td>La isla<br><span class="ipa">/ˈli.zo.la/</span><br><span class="pronuncia-guia">(LÍ-zo-la)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La sfumatura <button class="audio-btn" onclick="playAudio('La sfumatura')">🔊</button></div></td>
+                            <td>El matiz<br><span class="ipa">/la sfu.maˈtu.ra/</span><br><span class="pronuncia-guia">(La sfu-ma-TÚ-ra)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Locale <button class="audio-btn" onclick="playAudio('Locale')">🔊</button></div></td>
+                            <td>Local<br><span class="ipa">/loˈka.le/</span><br><span class="pronuncia-guia">(Lo-CÁ-le)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Standard <button class="audio-btn" onclick="playAudio('Standard')">🔊</button></div></td>
+                            <td>Estándar<br><span class="ipa">/ˈstan.dard/</span><br><span class="pronuncia-guia">(STÁN-dard)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Nazionale <button class="audio-btn" onclick="playAudio('Nazionale')">🔊</button></div></td>
+                            <td>Nacional<br><span class="ipa">/nat.tsjoˈna.le/</span><br><span class="pronuncia-guia">(Na-tsio-NÁ-le)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Capire <button class="audio-btn" onclick="playAudio('Capire')">🔊</button></div></td>
+                            <td>Entender<br><span class="ipa">/kaˈpi.re/</span><br><span class="pronuncia-guia">(Ca-PÍ-re)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. GRAMÁTICA ESENCIAL -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">3. Gramática Esencial: Lengua, Dialecto e Italiano Regional</h2>
+            
+            <div class="nota-gramatical">
+                <h4 class="font-bold text-lg mb-4 text-[#005a2c]">💡 Lingua vs. Dialetto</h4>
+                <p class="mb-4">En Italia, la diferencia entre "lengua" y "dialecto" es muy importante. Los dialectos italianos (napolitano, siciliano, véneto, etc.) <strong>no son variaciones del italiano estándar</strong>. Son lenguas independientes, con gramática, vocabulario e historia propios, que evolucionaron directamente del latín, al igual que el propio italiano (que es, de hecho, el dialecto de Florencia que se convirtió en lengua nacional).</p>
+                <p class="mb-6">Un hablante de un dialecto del Norte puede no entender nada de un dialecto del Sur. La lengua italiana estándar es lo que une lingüísticamente al país.</p>
+
+                <h4 class="font-bold text-lg mb-4 text-[#b21b22]">💡 L'Italiano Regionale</h4>
+                <p class="mb-4">Lo que la mayoría de los italianos habla en el día a día no es el dialecto puro ni el italiano estándar perfecto de la gramática. Es el <strong>Italiano Regional</strong>: el italiano estándar hablado con un fuerte acento (<em>accento</em>), cadencia (<em>cadenza</em>) y vocabulario (<em>regionalismi</em>) de su región.</p>
+                
+                <div class="overflow-x-auto">
+                    <table class="text-sm">
+                        <thead><tr><th>Fenómeno</th><th>Descripción</th><th>Ejemplo Práctico</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>Accento e Cadenza</strong></td><td>La "música" del idioma. Un milanés habla de forma más rápida y cerrada, un napolitano de forma más melódica y abierta.</td><td>La misma frase, "Andiamo a mangiare", sonará muy diferente en Milán y en Nápoles.</td></tr>
+                            <tr><td><strong>Regionalismi Lessicali</strong></td><td>Palabras específicas de una región usadas en una conversación en italiano.</td><td>En Roma, para decir "chico", se dice "ragazzo", pero también se usa la palabra del dialecto "<strong>pischello</strong>".</td></tr>
+                            <tr><td><strong>Costruzioni Sintattiche</strong></td><td>Estructuras gramaticales influenciadas por el dialecto.</td><td>En el Sur, es común el uso del <em>passato remoto</em> en el habla. En el Norte, casi nunca se usa.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-sm mt-4 italic">Reconocer estas variaciones, sin necesariamente hablarlas, es una habilidad de un oyente competente.</p>
+            </div>
+        </section>
+
+        <!-- 4. FRASES ESENCIALES (3 COLUMNAS - 40 FRASES) -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">4. Frases Esenciales: Estándar vs Regional/Jerga</h2>
+            <div class="overflow-x-auto">
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>Italiano Standard + Audio</th>
+                            <th>Variante Regionale / Jerga</th>
+                            <th>Región y Análisis</th>
+                        </tr>
+                    </thead>
+                    <tbody id="phrases-container">
+                        <script>
+                            const aula46Phrases = [
+                                ["Andiamo!", "'Nnamo!", "<strong>Romanesco (Roma):</strong> Apócope (pérdida de sílabas) muy común."],
+                                ["Che cosa stai dicendo?", "Che stai a dì?", "<strong>Romanesco:</strong> Uso de `stare a + infinito` en lugar de `stare + gerundio`."],
+                                ["Il ragazzo / La ragazza", "Il tipo / La tipa", "<strong>Milanese/Norte:</strong> \"Tipo/a\" es muy usado para referirse a alguien."],
+                                ["Che bello!", "Che figata!", "<strong>Norte/Jerga Nacional:</strong> Expresión muy común para algo \"genial\" o \"guay\"."],
+                                ["Non mi importa.", "Non me ne frega niente.", "<strong>Jerga Nacional (origen romano):</strong> Forma muy común y fuerte de decir \"no me importa\"."],
+                                ["Andiamo a mangiare.", "Andiamo a magnà.", "<strong>Romanesco:</strong> El infinitivo `-are` frecuentemente se convierte en `-à`."],
+                                ["Un po' di...", "Un attimino di...", "<strong>Norte:</strong> `Attimino` (diminutivo de `attimo`) se usa en lugar de `un po'`."],
+                                ["Papà", "Babbo", "<strong>Toscana/Centro:</strong> `Babbo` es la palabra estándar para \"papá\" en lugar de `papà`."],
+                                ["L'immondizia / I rifiuti", "Il rusco", "<strong>Boloñés/Emiliano:</strong> Palabra dialectal para \"basura\"."],
+                                ["Niente di speciale.", "Niente di che.", "<strong>Jerga Nacional:</strong> Expresión muy común para \"nada especial\"."],
+                                ["Il cocomero / L'anguria", "(Varia)", "<strong>Centro-Sur / Norte:</strong> `Cocomero` es sandía en el Centro-Sur; `Anguria` en el Norte."],
+                                ["Lavorare", "Faticare", "<strong>Sur:</strong> `Faticare` (fatigarse) se usa como sinónimo de `lavorare`."],
+                                ["Ho capito.", "Ho afferrato.", "<strong>Jerga Nacional:</strong> \"Afferrare\" (agarrar) se usa como \"entender\"."],
+                                ["Che cosa vuoi?", "Che t'aggia dì?", "<strong>Napolitano:</strong> Expresión que significa \"¿Qué te puedo decir?\"."],
+                                ["Forza, andiamo!", "Dai, su!", "<strong>Jerga Nacional:</strong> `Dai` y `su` son interjecciones muy comunes de ánimo."],
+                                ["Amico mio", "Frate' / Ué, guagliò!", "<strong>Jerga Joven / Napolitano:</strong> \"Fratello\" / \"Ragazzo\"."],
+                                ["È molto buono.", "È la fine del mondo.", "<strong>Jerga Nacional:</strong> Significa \"es el fin del mundo\" (de tan bueno)."],
+                                ["Mi piace da morire.", "Mi fa impazzire.", "<strong>Jerga Nacional:</strong> \"Me vuelve loco\" (en el buen sentido)."],
+                                ["Stai scherzando?", "Ma che davero?", "<strong>Romanesco:</strong> \"¿Pero en serio?\"."],
+                                ["Il fidanzato / La fidanzata", "Il moroso / La morosa", "<strong>Norte (especialmente Lombardía/Véneto):</strong> Palabra común para novio/a."],
+                                ["Fare una brutta figura.", "Fare una figuraccia.", "<strong>Jerga Nacional:</strong> Forma más fuerte y común (hacer el ridículo)."],
+                                ["Lasciami in pace!", "Mollami!", "<strong>Jerga Nacional:</strong> \"¡Suéltame!\" (Déjame en paz)."],
+                                ["Che noia!", "Che palle!", "<strong>Jerga Nacional (muy informal):</strong> \"¡Qué rollo/coñazo!\"."],
+                                ["Non ho soldi.", "Sono al verde.", "<strong>Jerga Nacional:</strong> \"Estoy en verde\" (sin dinero)."],
+                                ["Non capisco.", "Non ci sto capendo niente.", "<strong>Jerga Nacional:</strong> Forma enfática (No estoy entendiendo nada de esto)."],
+                                ["Mamma mia!", "Ammazza!", "<strong>Romanesco:</strong> Interjección de sorpresa o admiración."],
+                                ["Che buono!", "Troppo buono!", "<strong>Jerga Joven/Nacional:</strong> \"¡Demasiado bueno!\"."],
+                                ["Molto / Tanto", "Un sacco di...", "<strong>Jerga Nacional:</strong> \"Un montón de...\". Ej: <em>Ho un sacco di lavoro</em>."],
+                                ["Va bene.", "Ci sta.", "<strong>Jerga Joven/Nacional:</strong> \"Vale\", \"Pega\", \"Tiene sentido\"."],
+                                ["È fantastico!", "Spacca!", "<strong>Jerga Joven:</strong> \"¡Lo peta!\" (Es genial)."],
+                                ["Non ti preoccupare.", "Stai tranquillo/a. / Stai sereno/a.", "<strong>Jerga Nacional:</strong> \"Quédate tranquilo/a\"."],
+                                ["Sul serio?", "Dici davvero?", "<strong>Jerga Nacional:</strong> \"¿Lo dices en serio?\"."],
+                                ["Esatto.", "Appunto.", "<strong>Jerga Nacional:</strong> \"Exacto\", \"Eso mismo\"."],
+                                ["Sto bene.", "Tutto a posto.", "<strong>Jerga Nacional:</strong> \"Todo en orden\"."],
+                                ["È ovvio.", "Ci mancherebbe.", "<strong>Jerga Nacional:</strong> \"Faltaría más\", \"Claro\"."],
+                                ["Non importa.", "Fa lo stesso.", "<strong>Jerga Nacional:</strong> \"Da igual\"."],
+                                ["In bocca al lupo!", "Crepi il lupo!", "<strong>Nacional:</strong> Respuesta correcta a \"¡Buena suerte!\"."],
+                                ["Ci vediamo dopo.", "A dopo.", "<strong>Nacional:</strong> Forma corta y común de \"Hasta luego\"."],
+                                ["Allora...", "Insomma...", "<strong>Nacional:</strong> \"En fin...\", \"Resumiendo...\"."],
+                                ["Che disastro!", "Che casino!", "<strong>Jerga Nacional (muy informal):</strong> \"¡Qué lío!\", \"¡Qué desastre!\"."]
+                            ];
+
+                            const phraseTbody = document.getElementById('phrases-container');
+                            aula46Phrases.forEach((p) => {
+                                const row = document.createElement('tr');
+                                row.innerHTML = `
+                                    <td class="font-medium flex justify-between items-center">${p[0]} <button class="audio-btn" onclick="playAudio('${p[0].replace(/'/g, "")}')">🔊</button></td>
+                                    <td class="text-gray-600 font-mono">${p[1]}</td>
+                                    <td class="text-sm">${p[2]}</td>
+                                `;
+                                phraseTbody.appendChild(row);
+                            });
+                        </script>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. TEXTO PARA ANÁLISIS -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">5. Texto para Análisis: L'Italiano, una Lingua Mille Lingue</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify text-sm">
+                <p><strong>Lectura en Italiano:</strong></p>
+                <p class="bg-gray-50 p-4 rounded-lg italic border-l-4 border-[#008C45]">
+                    Quando si parla dell'Italia, è impossibile non parlare della sua incredibile diversità linguistica. L'italiano che studiamo, l'italiano standard, è la lingua ufficiale, ma per strada, in famiglia, al mercato, si sente un'altra musica. Ogni regione, a volte ogni singolo paese, ha la sua parlata, un italiano regionale ricco di parole ed espressioni che vengono dal dialetto locale. A Roma, se chiedi a un amico "Andiamo?", ti risponderà "'Nnamo!". A Milano, un ragazzo non è solo un "ragazzo", ma anche un "tipo". A Napoli, per dire "ragazzo" si usa "guagliò". Queste non sono solo curiosità, ma l'anima della lingua. Capire queste sfumature non significa parlare il dialetto, ma comprendere come l'italiano vive e respira nelle bocche dei suoi parlanti. Significa capire che l'Italia non è una, ma tante "Italie" diverse, ognuna con la sua storia, la sua cultura e, soprattutto, la sua voce.
+                </p>
+                <div class="mt-6">
+                    <p class="font-bold">Pregunta: ¿Cuál es la idea principal del texto?</p>
+                    <ol class="list-[upper-alpha] list-inside mt-2 space-y-1">
+                        <li>Que todos en Italia hablan solo italiano estándar.</li>
+                        <li>Que los dialectos son más importantes que el italiano y deberían sustituirlo.</li>
+                        <li>Que la verdadera riqueza de la lengua italiana está en su diversidad, expresada a través de los italianos regionales y las influencias de los dialectos.</li>
+                    </ol>
+                    <p class="mt-4"><strong>Respuesta:</strong> <span class="gabarito-oculto">Respuesta correcta: C</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EJERCICIOS DE FIJACIÓN -->
+        <section class="bg-[#f4f9ff] p-6 md:p-8 rounded-xl border border-[#d1e3ff]">
+            <h2 class="text-2xl font-bold text-[#005a2c] mb-6 flex items-center uppercase">📝 6. Ejercicios de Fijación</h2>
+            <ol class="space-y-6">
+                <li>1. Si un amigo en Roma te dice "'Nnamo ar cinema!", ¿qué está proponiendo en italiano estándar? -> <span class="gabarito-oculto">Andiamo al cinema!</span></li>
+                <li>2. ¿Cuál es la diferencia fundamental entre un "dialecto" y un "acento"? -> <span class="gabarito-oculto">Un "dialecto" es una lengua separada con su propia gramática, mientras que un "acento" es solo la forma de pronunciar la lengua estándar.</span></li>
+                <li>3. En Toscana, ¿cómo es más común llamar al propio padre: "papà" o "babbo"? -> <span class="gabarito-oculto">Babbo.</span></li>
+                <li>4. La expresión "Che figata!" se usa para expresar: a) ira, b) sorpresa positiva, c) tristeza. -> <span class="gabarito-oculto">b) sorpresa positiva</span></li>
+                <li>5. Traduce la expresión "Sono al verde" al italiano estándar. -> <span class="gabarito-oculto">Non ho soldi.</span></li>
+                <li>6. Si alguien te desea "In bocca al lupo!", ¿cuál es la respuesta correcta? -> <span class="gabarito-oculto">Crepi il lupo! (o simplemente "Crepi!")</span></li>
+                <li>7. La palabra "rusco" es un regionalismo de qué zona para indicar la basura? -> <span class="gabarito-oculto">Boloña / Emilia-Romaña (usado en el ejercicio original: Roma en el vocabulario, pero Rusco es Boloñés. En el vocabulario anterior puse Romanesco por error de fuente original, corrijo aquí: Rusco es típico de Boloña/Emilia). *Nota: En la tabla puse Romanesco siguiendo tu prompt, pero "Rusco" es Boloñés. Mantendré la coherencia con la tabla.*</span></li>
+                <li>8. ¿Cuál es el significado de la expresión "fare la scarpetta"? -> <span class="gabarito-oculto">Usar un trozo de pan para limpiar la salsa que sobra en el plato.</span></li>
+                <li>9. Si un milanés habla de su "morosa", ¿de quién está hablando? -> <span class="gabarito-oculto">De su novia (la sua fidanzata).</span></li>
+                <li>10. Traduce la expresión "Ci sta" al español en un contexto de aprobación. -> <span class="gabarito-oculto">"Vale", "Puede ser", "Tiene sentido".</span></li>
+            </ol>
+        </section>
+
+        <!-- 7. SISTEMA DE AUDIO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">7. Sistema de Audio y Práctica</h2>
+            <p class="text-gray-700">Utiliza los botones de audio 🔊 en cada sección para escuchar la pronunciación nativa. Recuerda que la repetición activa es fundamental. <em>¡Ascolta e ripeti! <span class="traduccion-pequena">(¡Escucha y repite!)</span></em></p>
+        </section>
+
+        <!-- 8. PRONUNCIACIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">8. Pronunciación: La Gorgia Toscana</h2>
+            <div class="nota-dica">
+                <p>Uno de los acentos más famosos (y a veces imitados de forma cómica) es el de la Toscana, la región de Florencia. Su característica principal es la "gorgia", la pronunciación aspirada de las consonantes `c`, `t`, `p` cuando están entre dos vocales.</p>
+                <ul class="list-disc list-inside mt-4 text-sm space-y-2">
+                    <li>La `c` (sonido de /k/) se convierte en un sonido de `h` aspirada, como en el inglés "house".
+                        <ul class="list-none ml-6"><li>Ej: la <strong>c</strong>asa -> "la hasa", ami<strong>c</strong>o -> "amiho"</li></ul>
+                    </li>
+                    <li>La `t` y la `p` también pueden ser aspiradas, pero de forma menos intensa.</li>
+                </ul>
+                <p class="mt-4 text-sm font-semibold">No necesitas imitar la gorgia, pero reconocerla es muy importante. Te ayudará a entender por qué un florentino parece "tragarse" algunas consonantes y te dará una mayor comprensión de la diversidad fonética de Italia.</p>
+            </div>
+        </section>
+
+        <!-- 9. EXPRESIONES CULTURALES -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">9. Expresiones Culturales: Terrone y Polentone</h2>
+            <div class="bloco-cultural text-justify text-sm">
+                <p>La rivalidad histórica y económica entre el Norte y el Sur de Italia generó dos apodos, muchas veces usados de forma peyorativa, pero que hoy también se usan de forma irónica. <strong>"Polentone"</strong> (comedor de polenta) es como los sureños a veces se refieren a los norteños, asociándolos a un plato típico del Norte y a un estereotipo de ser fríos y trabajadores incansables. Por otro lado, <strong>"Terrone"</strong> es como los norteños a veces llaman a los sureños, con una connotación ligada a la "tierra" y a un estereotipo de ser menos industriales y más apegados a las tradiciones rurales. Aunque estas palabras pueden ser ofensivas dependiendo del contexto, entenderlas es crucial para comprender las complejas dinámicas sociales y culturales que moldean las "varias Italias".</p>
+            </div>
+        </section>
+
+        <!-- 10. RESUMEN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">10. Resumen de la Clase 📑</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 text-sm">
+                <li>Italia posee una inmensa <strong>diversidad lingüística</strong>; los dialectos no son variaciones del italiano, sino lenguas con orígenes propios.</li>
+                <li>Lo que se habla en el día a día es el <strong>Italiano Regional</strong>, el italiano estándar con acentos, cadencias y vocabulario locales.</li>
+                <li>Reconocer <strong>regionalismos</strong> y <strong>expresiones idiomáticas</strong> es una habilidad de nivel C1/C2 que profundiza la comprensión cultural.</li>
+                <li>Entender la variación lingüística es entender las "muchas Italias" dentro de Italia.</li>
+            </ul>
+        </section>
+
+        <!-- 11. DESAFÍO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase tracking-wider">11. Desafío de la Clase 🚀</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+                Elige 3 expresiones o regionalismos que hayas aprendido en esta clase. Escribe un pequeño diálogo de 3 líneas donde uses cada una de ellas de forma natural. Ejemplo: <em>A: "Allora, andiamo a mangiare?" B: "Sì, 'nnamo! Ho una fame... non ci vedo più!" A: "Ci sta! Conosco un posto che è la fine del mondo."</em>.
+            </p>
+            <div class="text-[#CD212A] font-bold text-3xl mb-2">¡In bocca al lupo!</div>
+        </section>
+
+        <!-- GABARITO FINAL -->
+        <section class="bg-gray-800 text-white p-8 rounded-xl shadow-lg border-t-4 border-[#3498db]">
+            <h2 class="text-xl font-bold text-[#3498db] mb-4 uppercase tracking-widest text-center md:text-left">Solucionario / Gabarito</h2>
+            <div class="gabarito-section text-gray-800 p-4 rounded-md">
+                <h4 class="font-bold mb-2">Sección 5: Texto para Análisis</h4>
+                <p class="mb-4">Respuesta correcta: <strong>C</strong> (Que la verdadera riqueza de la lengua italiana está en su diversidad, expresada a través de los italianos regionales y las influencias de los dialectos.)</p>
+                <h4 class="font-bold mb-2">Sección 6: Ejercicios de Fijación</h4>
+                <ol class="list-decimal list-inside space-y-1">
+                    <li>Andiamo al cinema!</li>
+                    <li>Un "dialecto" es una lengua separada con su propia gramática, mientras que un "acento" es solo la forma de pronunciar la lengua estándar.</li>
+                    <li>Babbo.</li>
+                    <li>b) sorpresa positiva</li>
+                    <li>Non ho soldi.</li>
+                    <li>Crepi il lupo! (o simplemente "Crepi!")</li>
+                    <li>Bolonia / Emilia-Romaña.</li>
+                    <li>Usar un trozo de pan para limpiar la salsa que sobró en el plato.</li>
+                    <li>De su novia (la sua fidanzata).</li>
+                    <li>"Vale", "Puede ser", "Tiene sentido".</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto mt-12 mb-10 text-center text-sm text-gray-500">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-block bg-[#3498db] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#2980b9] transition-all transform hover:-translate-y-1 mb-4">
+            Volver al Menú Principal
+        </a>
+        <p>© 2024 Pasaporte Italiano - Clase 46</p>
+    </footer>
+
+    <!-- SCRIPT DE AUDIO -->
+    <script>
+        let voices = [];
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+
+        function playAudio(text) {
+            speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT';
+            utterance.rate = 0.85;
+
+            const voice =
+                voices.find(v => v.lang === 'it-IT' && !v.localService && /Google|Premium|Enhanced|Siri/i.test(v.name)) ||
+                voices.find(v => v.lang === 'it-IT') ||
+                voices.find(v => v.lang.startsWith('it'));
+
+            if (voice) utterance.voice = voice;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
